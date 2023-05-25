@@ -41,7 +41,7 @@ In the SIGVerse setting window, set to use MySQL.
 
 Since an error occurs in the [Console] tab of the Unity editor, add the MySQL library to the Unity editor.
 
-1. Access [[Download Site(Archived Versions)>https://downloads.mysql.com/archives/c-net/]] of Connector/NET.
+1. Access [Download Site(Archived Versions)](https://downloads.mysql.com/archives/c-net/) of Connector/NET.
 1. Select [''8.0.15''] for [Product Version], [.NET & Mono] for [Operating System], and click [Download].　*NOT 8.0.25.
 1. When you unzip the downloaded zip file, confirm that MySql.Data.dll and Google.Protobuf.dll exist in the "v4.5.2" folder.
 1. Copy the two files by drag and drop into [Assets/Plugins] on the [Project] tab.
