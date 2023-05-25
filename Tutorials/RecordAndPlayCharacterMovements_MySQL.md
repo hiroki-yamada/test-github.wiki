@@ -14,21 +14,21 @@ It can be installed using the MySQL Installer for Windows.
 2. Connect to the MySQL Server using MySQL Workbench.
 3. Paste the following command into the Query field.
 ```sql
- CREATE DATABASE sigverse;
+CREATE DATABASE sigverse;
 
- CREATE USER sigverse@'%' IDENTIFIED BY 'sigverse';
+CREATE USER sigverse@'%' IDENTIFIED BY 'sigverse';
 
- GRANT ALL ON sigverse.* TO sigverse@'%';
+GRANT ALL ON sigverse.* TO sigverse@'%';
 
- USE sigverse;
+USE sigverse;
 
- CREATE TABLE `playbacker_motion_data` (
+CREATE TABLE `playbacker_motion_data` (
    `recording_id` int NOT NULL,
    `elapsed_time` int NOT NULL,
    `data_type` int NOT NULL,
    `motion_data` text NOT NULL,
    PRIMARY KEY (`elapsed_time`,`data_type`,`recording_id`)
- ) ENGINE=InnoDB DEFAULT CHARSET=UTF8MB4;
+) ENGINE=InnoDB DEFAULT CHARSET=UTF8MB4;
 ```
 4. Execute [Query]-[Execute (All or Selection)].
 
