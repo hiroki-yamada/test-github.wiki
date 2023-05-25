@@ -123,7 +123,7 @@ catkin_make
 
 ### Install TurtleBot3 Packages
 
-Install ROS packages to use [[Turtlebot3>http://wiki.ros.org/turtlebot3]].   
+Install ROS packages to use [Turtlebot3](http://wiki.ros.org/turtlebot3).   
 ```sh
 sudo apt install ros-noetic-rgbd-launch
 sudo apt install ros-noetic-gmapping
