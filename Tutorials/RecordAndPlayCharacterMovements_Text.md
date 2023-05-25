@@ -34,5 +34,7 @@ Screenshot of the example scene. (It might differ from the latest version)
 Screenshot of the example scene. (It might differ from the latest version)
 ![PlaybackTextRecording](./Tutorials/images/PlaybackTextPlaying.png)
 
+---
+
 **Reference Video**  
 [![Movie](https://img.youtube.com/vi/6YDEo9Kmjj4/0.jpg)](https://www.youtube.com/watch?v=6YDEo9Kmjj4)

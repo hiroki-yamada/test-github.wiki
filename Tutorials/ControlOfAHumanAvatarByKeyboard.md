@@ -18,5 +18,7 @@ The following screen will be displyed at the operation.
 ## Note
 - If the avatar does not move forward when you press the up key, launching the Unity editor as an administrator may work.
 
+---
+
 **Reference Video**  
 [![Movie](https://img.youtube.com/vi/yKTyewBoSTc/0.jpg)](https://www.youtube.com/watch?v=yKTyewBoSTc)
