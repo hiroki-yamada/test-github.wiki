@@ -48,7 +48,6 @@ Please execute the following steps for the Unity example scene.
 
 ## Example Scenes
 
-- [[Hooom|Home]]
 - [[Control of a human avatar by keyboard]]
 - [[Record and Play Character Movement (Save to Text file)]]
 - [[Record and Play Character Movement (Save to MySQL)]]
