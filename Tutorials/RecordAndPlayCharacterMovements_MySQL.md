@@ -13,7 +13,7 @@ It can be installed using the MySQL Installer for Windows.
     - MySQL Root Password: Any
 2. Connect to the MySQL Server using MySQL Workbench.
 3. Paste the following command into the Query field.
-```
+```MySQL
  CREATE DATABASE sigverse;
 
  CREATE USER sigverse@'%' IDENTIFIED BY 'sigverse';
