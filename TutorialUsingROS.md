@@ -61,7 +61,7 @@ Please use with caution.
 wget https://raw.githubusercontent.com/SIGVerse/docker-ros/main/noetic/sigverse_setup.sh
 chmod +x sigverse_setup.sh
 . /sigverse_setup.sh
-source   /.bashrc
+source ~/.bashrc
 ```
 
 ## Installation of required libraries (manual)
