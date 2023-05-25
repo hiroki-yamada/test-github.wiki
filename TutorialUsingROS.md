@@ -18,7 +18,7 @@ The ROS requirement is that the OS is **Ubuntu 20.04** and ROS [Distribution](ht
 
 # Build Windows Environment
 
-Please refer to [here|Tutorial#System Requirements]] to build the Windows environment.  
+Please refer to [[here|Tutorial#System Requirements]] to build the Windows environment.  
 After that, please build the following environment.
 
 # Build Ubuntu Environment
