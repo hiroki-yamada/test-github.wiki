@@ -50,7 +50,7 @@ Please execute the following steps for the Unity example scene.
 
 - [[Control of a human avatar by keyboard|ControlOfAHumanAvatarByKeyboard]]
 - [[Record and Play Character Movement (Save to Text file)|RecordAndPlayCharacterMovements_Text]]
-- [[Record and Play Character Movement (Save to MySQL)]]
+- [[Record and Play Character Movement (Save to MySQL)|RecordAndPlayCharacterMovements_MySQL]]
 
 
 # Example Scenes with ROS
