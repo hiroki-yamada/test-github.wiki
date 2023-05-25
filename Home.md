@@ -2,9 +2,9 @@
 
 [[/images/SIGVerse_concept.jpg]]
 
-<center>
+<p align="center">
     <img src="./images/SIGVerse_concept.jpg">
-</center>
+</p>
 
 ### What is SIGVerse
 
