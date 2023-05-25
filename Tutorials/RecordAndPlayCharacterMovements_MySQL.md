@@ -51,8 +51,6 @@ Since an error occurs in the [Console] tab of the Unity editor, add the MySQL li
 
 ## Startup Procedure
 
-//Start the [Assets/SIGVerse/ExampleScenes/Playbacker/Playbacker(.unity)] scene with reference to [here](Tutorial for ver.3#open_scene).
-
 Follow the steps below to run the Unity example scene.
 
 1. Open the SIGVerse project in Unity.
