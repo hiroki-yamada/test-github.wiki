@@ -149,9 +149,9 @@ Execute the following command in Ubuntu side to check the IP address.
 ```sh
 hostname -I
 ```
-1. Open the SIGVerse project in Unity.
-1. Click [SIGVerse]-[SIGVerse Settings] in the Unity menu to open the SIGVerse settings window.
-1. Enter the IP address of Ubuntu side in [Config file Settings]-[Rosbridge IP].   
+2. Open the SIGVerse project in Unity.
+3. Click [SIGVerse]-[SIGVerse Settings] in the Unity menu to open the SIGVerse settings window.
+4. Enter the IP address of Ubuntu side in [Config file Settings]-[Rosbridge IP].   
 (You can also change [Rosbridge Port] and [SIGVerse Bridge Port] in the same way.)
 
 ![SIGVerseSettings](./Tutorials/images/SIGVerseSettings.png)
