@@ -38,7 +38,7 @@ Please unzip it to a short directory such as "C:\SIGVerse".
 
 
 # Example Scenes without ROS
-## Execution of Unity Scene [#open_scene]
+## Execution of Unity Scene
 
 Please execute the following steps for the Unity example scene.
 

@@ -4,7 +4,7 @@ This section describes examples using ROS.
 For the examples which do not requires ROS, please see [[here|Tutorial]].
 
 
-# System Requirements [#SystemRequirements]
+# System Requirements
 
 If you want to use ROS, prepare an Ubuntu environment and install ROS there.   
 ROS communicates with Unity on Windows.   
@@ -142,7 +142,7 @@ Install the PR2 packages with the following command to use the PR2.
 
 # Execute Example Scenes with ROS
 
-## Unity Scene Execution [#open_scene]
+## Unity Scene Execution
 
 Before running the Unity example scene, you need to set the IP address for ROS on Unity.
 
