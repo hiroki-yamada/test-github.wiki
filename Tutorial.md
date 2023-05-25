@@ -5,16 +5,11 @@ The SIGVerse system requires Unity 3D on Windows. The developer team has confirm
 
 It is strongly recommended satisfying the [Unity System Requirements](https://unity3d.com/unity/system-requirements).
 
-**Unity Editor**
+**Unity Editor**  
 ![UnityEditor](./images/UnityEditor.png)
 
-
-
-
 # Environment Setup
-
 ## Installation of Unity 3D
-
 
 + Open [Unity Hub download page](https://unity3d.com/get-unity/download).
 + Click [Download Unity Hub] to download and install the Unity Hub.
@@ -41,10 +36,7 @@ Please unzip it to a short directory such as "C:\SIGVerse".
 + Click [SIGVerseProject] in the project list.
 
 
-
 # Example Scenes without ROS
-
-
 ## Execution of Unity Scene [#open_scene]
 
 Please execute the following steps for the Unity example scene.
@@ -60,12 +52,6 @@ Please execute the following steps for the Unity example scene.
 - [[Record and Play Character Movement (Save to MySQL)]]
 
 
-
 # Example Scenes with ROS
 
 Execution of examples using ROS is explained on [[here>Tutorial using ROS for ver.3]].
-
-
-        - -
-
-#counter
