@@ -11,8 +11,8 @@ You can download MySQL product from [here](https://dev.mysql.com/downloads/). (A
 It can be installed using the MySQL Installer for Windows.
     - Setup Type: Developer Default
     - MySQL Root Password: Any
-1. Connect to the MySQL Server using MySQL Workbench.
-1. Paste the following command into the Query field.
+2. Connect to the MySQL Server using MySQL Workbench.
+3. Paste the following command into the Query field.
 ```
  CREATE DATABASE sigverse;
 
