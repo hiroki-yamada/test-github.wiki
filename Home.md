@@ -1,4 +1,9 @@
+<!--
 ![SIGVerse Concept](./images/SIGVerse_concept.jpg)
+-->
+<p align="center">
+  <img src="./images/SIGVerse_concept.jpg" />
+</p>
 
 # What is SIGVerse
 
