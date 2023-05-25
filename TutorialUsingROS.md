@@ -57,7 +57,7 @@ If this procedure is performed, the subsequent manual installation steps are not
 We have confirmed the operation with the standard installation of ROS Noetic.   
 Therefore, if the name of the ROS workspace is not catkin_ws, it will not install properly.   
 Please use with caution.
-```bash
+```sh
 wget https://raw.githubusercontent.com/SIGVerse/docker-ros/main/noetic/sigverse_setup.sh
 chmod +x sigverse_setup.sh
 . /sigverse_setup.sh
@@ -69,86 +69,86 @@ source ~/.bashrc
 ### Add commands to .bashrc.
 Add "  /catkin_ws/devel/setup.bash" to .bashrc to simplify subsequent commands.   
 Be careful if you manage multiple ROS workspaces.
-```
- $ echo "source   /catkin_ws/devel/setup.bash" >>   /.bashrc
- $ source   /.bashrc
+```sh
+echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
+source ~/.bashrc
 ```
 
 ### Install ROSBridge_suite
 Start the terminal and execute the following command.
-```
- $ sudo apt-get install ros-noetic-rosbridge-server
+```sh
+sudo apt-get install ros-noetic-rosbridge-server
 ```
 
 
 ### Install Mongo C driver
 In the terminal, execute the following command:
-```
- $ cd   /Downloads
- $ wget https://github.com/mongodb/mongo-c-driver/releases/download/1.4.2/mongo-c-driver-1.4.2.tar.gz
- $ tar zxvf mongo-c-driver-1.4.2.tar.gz
- $ cd mongo-c-driver-1.4.2
- $ ./configure
- $ make
- $ sudo make install
+```sh
+cd ~/Downloads
+wget https://github.com/mongodb/mongo-c-driver/releases/download/1.4.2/mongo-c-driver-1.4.2.tar.gz
+tar zxvf mongo-c-driver-1.4.2.tar.gz
+cd mongo-c-driver-1.4.2
+./configure
+make
+sudo make install
 ```
 
 ### Install Mongo C++ driver
 In the terminal, execute the following command:
-```
- $ cd   /Downloads
- $ wget https://github.com/mongodb/mongo-cxx-driver/archive/r3.0.3.tar.gz
- $ tar zxvf r3.0.3.tar.gz
- $ cd mongo-cxx-driver-r3.0.3/build
- $ cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DLIBMONGOC_DIR=/usr/local -DLIBBSON_DIR=/usr/local ..
- $ sudo make EP_mnmlstc_core
- $ make
- $ sudo make install
+```sh
+cd ~/Downloads
+wget https://github.com/mongodb/mongo-cxx-driver/archive/r3.0.3.tar.gz
+tar zxvf r3.0.3.tar.gz
+cd mongo-cxx-driver-r3.0.3/build
+cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DLIBMONGOC_DIR=/usr/local -DLIBBSON_DIR=/usr/local ..
+sudo make EP_mnmlstc_core
+make
+sudo make install
 ```
 
 ### Install gnome-terminal
 If gnome-terminal is not installed, please install it.
-```
- $ sudo apt install gnome-terminal
+```sh
+sudo apt install gnome-terminal
 ```
 ### sigverse_ros_bridge settings
 In the terminal, execute the following command:
+```sh
+cd ~/catkin_ws/src
+git clone https://github.com/SIGVerse/sigverse_ros_package.git
+cd ..
+catkin_make
 ```
- $ cd   /catkin_ws/src
- $ git clone https://github.com/SIGVerse/sigverse_ros_package.git
- $ cd ..
- $ catkin_make
-```
-
 
 
 ### Install TurtleBot3 Packages
 
 Install ROS packages to use [[Turtlebot3>http://wiki.ros.org/turtlebot3]].   
-```
- $ sudo apt install ros-noetic-rgbd-launch
- $ sudo apt install ros-noetic-gmapping
- $ sudo apt install ros-noetic-turtlebot3*
+```sh
+sudo apt install ros-noetic-rgbd-launch
+sudo apt install ros-noetic-gmapping
+sudo apt install ros-noetic-turtlebot3*
 ```
 ### Install PR2 Package
 Install the PR2 packages with the following command to use the PR2.
-```
- $ sudo apt-get install ros-noetic-pr2*
+```sh
+sudo apt-get install ros-noetic-pr2*
 
- $ cd $ROS_ROOT/../prosilica_camera
- $ sudo mkdir plugins
- $ sudo cp nodelet_plugins.xml plugins/
+cd $ROS_ROOT/../prosilica_camera
+sudo mkdir plugins
+sudo cp nodelet_plugins.xml plugins/
 ```
 
 # Execute Example Scenes with ROS
-
 ## Unity Scene Execution
 
 Before running the Unity example scene, you need to set the IP address for ROS on Unity.
 
 1. Check the IP address of the Ubuntu side.   
 Execute the following command in Ubuntu side to check the IP address.
-  $ hostname -I
+```sh
+hostname -I
+```
 1. Open the SIGVerse project in Unity.
 1. Click [SIGVerse]-[SIGVerse Settings] in the Unity menu to open the SIGVerse settings window.
 1. Enter the IP address of Ubuntu side in [Config file Settings]-[Rosbridge IP].   
