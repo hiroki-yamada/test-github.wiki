@@ -1,7 +1,10 @@
 
 
-[[/images/SIGVerse_concept.jpg|ALT TEXT]]
+[[/images/SIGVerse_concept.jpg]]
 
+<center>
+    <img src="./images/SIGVerse_concept.jpg">
+</center>
 
 ### What is SIGVerse
 
