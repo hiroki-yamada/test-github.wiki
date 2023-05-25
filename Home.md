@@ -1,12 +1,8 @@
-
-
-[[/images/SIGVerse_concept.jpg]]
-
 <p align="center">
     <img src="./images/SIGVerse_concept.jpg">
 </p>
 
-### What is SIGVerse
+# What is SIGVerse
 
 Understanding the mechanism of intelligence in human beings and animals is
 one of the most important approaches to developing intelligent robot
