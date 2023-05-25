@@ -11,13 +11,13 @@ It is strongly recommended satisfying the [Unity System Requirements](https://un
 # Environment Setup
 ## Installation of Unity 3D
 
-+ Open [Unity Hub download page](https://unity3d.com/get-unity/download).
-+ Click [Download Unity Hub] to download and install the Unity Hub.
-+ Open [Unity download page](https://unity3d.com/get-unity/download/archive).
-+ Click [Unity 2021.x]->[Unity 2021.3.3f1]->[Unity Hub] to install Unity using Unity Hub.   
+1. Open [Unity Hub download page](https://unity3d.com/get-unity/download).
+1. Click [Download Unity Hub] to download and install the Unity Hub.
+1. Open [Unity download page](https://unity3d.com/get-unity/download/archive).
+1. Click [Unity 2021.x]->[Unity 2021.3.3f1]->[Unity Hub] to install Unity using Unity Hub.   
 (There is no need to add modules on the add module window)
-+ Click the human icon at the top right of Unity Hub and click [Sign in].
-+ Create a Unity account and sign in.
+1. Click the human icon at the top right of Unity Hub and click [Sign in].
+1. Create a Unity account and sign in.
 
 
 ## Download of SIGVerse Unity Project
