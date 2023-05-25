@@ -48,7 +48,7 @@ Please execute the following steps for the Unity example scene.
 
 ## Example Scenes
 
-- [[Control of a human avatar by keyboard]]
+- [[Control of a human avatar by keyboard|./Tutorial/ControlOfAHumanAvatarByKeyboard]]
 - [[Record and Play Character Movement (Save to Text file)]]
 - [[Record and Play Character Movement (Save to MySQL)]]
 
