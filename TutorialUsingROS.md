@@ -57,11 +57,11 @@ If this procedure is performed, the subsequent manual installation steps are not
 We have confirmed the operation with the standard installation of ROS Noetic.   
 Therefore, if the name of the ROS workspace is not catkin_ws, it will not install properly.   
 Please use with caution.
-```
- $ wget https://raw.githubusercontent.com/SIGVerse/docker-ros/main/noetic/sigverse_setup.sh
- $ chmod +x sigverse_setup.sh
- $ . /sigverse_setup.sh
- $ source   /.bashrc
+```sh
+wget https://raw.githubusercontent.com/SIGVerse/docker-ros/main/noetic/sigverse_setup.sh
+chmod +x sigverse_setup.sh
+. /sigverse_setup.sh
+source   /.bashrc
 ```
 
 ## Installation of required libraries (manual)
