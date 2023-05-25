@@ -9,7 +9,7 @@ For the examples which do not requires ROS, please see [[here|Tutorial]].
 If you want to use ROS, prepare an Ubuntu environment and install ROS there.   
 ROS communicates with Unity on Windows.   
 
-The requirements for Windows can be found at [[here>Tutorial for ver.3#SystemRequirements]].
+The requirements for Windows can be found at [[here|Tutorial#System Requirements]].
 
 The ROS requirement is that the OS is **Ubuntu 20.04** and ROS [Distribution](http://wiki.ros.org/Distributions) is **Noetic Ninjemys**.
 
