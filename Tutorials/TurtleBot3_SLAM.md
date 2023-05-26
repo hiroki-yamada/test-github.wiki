@@ -17,7 +17,7 @@ Open a new terminal and run the following command:
 roslaunch sigverse_turtlebot3_laser_distance_sensor slam.launch
 ```
 
-### Windows startup procedure
+### Windows side startup procedure
 
 Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/LaserDistanceSensor(.unity)] scene with reference to [[here|TutorialUsingROS#Unity-Scene-Execution]].
 
