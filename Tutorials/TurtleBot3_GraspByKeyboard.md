@@ -38,5 +38,5 @@ Windows side (The details may differ from the latest version)
 ![TurtleBot3GraspTeleopWindows](./Tutorials/images/TurtleBot3GraspTeleopWindows.png)
 
 ---
-**Reference Video**
+**Reference Video**  
 [![Movie](https://img.youtube.com/vi/D2m6CGQXjwI/0.jpg)](https://www.youtube.com/watch?v=D2m6CGQXjwI)
