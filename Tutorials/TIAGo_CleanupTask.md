@@ -29,7 +29,7 @@ When "1" is entered on the ROS side, task message is sent from Unity to ROS.
 When "2" is entered on the ROS side, the human avatar will tell you what to grasp and where to carry it by pointing.
 
 Please operate the robot to grasp and carry the target object.   
-If the cleanup task is successful, "Task Finished" is displayed.
+If the cleanup task is successful, "Task Finished" is displayed.  
     **Check the terminal for details of the operation.**
 
 If you want to finish, stop the Unity side and then the ROS side.
