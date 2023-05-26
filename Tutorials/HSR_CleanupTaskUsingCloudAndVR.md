@@ -166,8 +166,8 @@ https://doc.photonengine.com/server/current/applications/loadbalancing/applicati
 # Execution Procedure
 
 If you want to run as a human (VR), please follow [here](#human-vr-execution-procedure).  
-If you want to run as a robot (ROS), please follow [[here|#robot-ros-execution-procedure]].  
-It doesn't matter which one you run first, but if you want to use a local server, please [[Launch Photon Server|#LaunchPhotonServer]] first.
+If you want to run as a robot (ROS), please follow [here](#robot-ros-execution-procedure).  
+It doesn't matter which one you run first, but if you want to use a local server, please [Launch Photon Server](#LaunchPhotonServer) first.
 
 ### Note
 
