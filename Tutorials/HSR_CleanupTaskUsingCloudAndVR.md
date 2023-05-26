@@ -34,7 +34,7 @@ https://doc.photonengine.com/en-us/server/current/operations/requirements
 
 ### VR Headset
 You need to meet the system requirements for the VR headset to work.   
-It has been tested with ''Oculus Quest 2'' and ''VIVE Cosmos''.    
+It has been tested with **Oculus Quest 2** and **VIVE Cosmos**.    
 For VR devices other than these, you may need to do the SteamVR binding.   
 https://valvesoftware.github.io/steamvr_unity_plugin/tutorials/SteamVR-Input.html#binding-actions
 
@@ -163,7 +163,7 @@ https://doc.photonengine.com/en-us/server/current/applications/loadbalancing/app
 1. Click [Reimport] button to rebuild.
 
 
-# Execution Procedure[#Execution]
+# Execution Procedure
 
 If you want to run as a human (VR), please follow [[here|#Human-(VR)-Execution-procedure]].  
 If you want to run as a robot (ROS), please follow [[here|#Robot-(ROS)-Execution-procedure]].  
@@ -179,7 +179,7 @@ To solve this problem, you may need to run the robot side in the Unity editor or
 
 
 
-# Human (VR) Execution procedure [#human_execution]
+# Human (VR) Execution procedure
 ## Startup Procedure
 
 ** * If you want to use a local server, please [[Launch Photon Server|#LaunchPhotonServer]] first. **
