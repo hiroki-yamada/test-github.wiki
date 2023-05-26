@@ -23,9 +23,9 @@ Please refer [[the environment construction of (HSR)Cleanup Task using Cloud and
     - Human (VR) side execution procedure  
 Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVRwithMotionRecorder(.unity)] scene
     - Robot (ROS) side execution procedure
-```sh
-roslaunch sigverse_hsr_teleop_key teleop_key.launch
-```
+  ```sh
+  roslaunch sigverse_hsr_teleop_key teleop_key.launch
+  ```
 1. Press the start recording button to start recording.
 ![CleanupRec_RecStart](./Tutorials/images/CleanupRec_RecStart.png)
 1. Operate a human avatar and robot avatar.
