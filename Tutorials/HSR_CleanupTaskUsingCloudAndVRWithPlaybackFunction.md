@@ -2,6 +2,7 @@
 This example records and plays back the motions of a human, a robot, and several objects.  
 A record/playback function for motions and messages has been added to [[(HSR)Cleanup Task using Cloud and VR|HSR_CleanupTaskUsingCloudAndVR]].  
 Please try [[(HSR)Cleanup Task using Cloud and VR|HSR_CleanupTaskUsingCloudAndVR]] first.  
+
 A record/playback button has been added to the upper right of the screen.   
 Motions and messages are recorded in a text file.
 
