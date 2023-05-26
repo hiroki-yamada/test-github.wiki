@@ -41,7 +41,7 @@ https://valvesoftware.github.io/steamvr_unity_plugin/tutorials/SteamVR-Input.htm
 You will also need to install [Steam](https://store.steampowered.com/about/) and [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) on your PC.   
 Download the installer from the official website and install it.
 
-Please install [Oculus Software](https://www.oculus.com/setup/) to use Oculus Headsets. [Oculus Link](https://support.oculus.com/articles/headsets-and-accessories/oculus-link/index-oculus-link) is also required.   
+Please install [Oculus Software](https://www.meta.com/quest/setup/) to use Oculus Headsets. [Oculus Link](https://support.oculus.com/articles/headsets-and-accessories/oculus-link/index-oculus-link) is also required.   
 Please install [VIVE Software](https://www.vive.com/us/setup) to use VIVE Headsets.
 
 ## Prerequisites for Robot (ROS)
