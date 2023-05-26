@@ -26,12 +26,12 @@ Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVRwithMotionRecorder(.uni
       ```sh
       roslaunch sigverse_hsr_teleop_key teleop_key.launch
       ```
-1. Press the start recording button to start recording.
+1. Press the start recording button to start recording.  
 ![CleanupRec_RecStart](./Tutorials/images/CleanupRec_RecStart.png)
 1. Operate a human avatar and robot avatar.
-1. Press the stop recording button.
+1. Press the stop recording button.  
 ![CleanupRec_RecStop](./Tutorials/images/CleanupRec_RecStop.png)
-1. Under the MotionData folder, you can check the data file in Motions_yyyyMMdd_HHmmss.dat format.
+1. Under the MotionData folder, you can check the data file in Motions_yyyyMMdd_HHmmss.dat format.  
 ![CleanupRec_DataFolder](./Tutorials/images/CleanupRec_DataFolder.png)
 1. Stop the application.   
 &#x2a; You can continue to enter the playback mode without exiting, but basically you need to reboot.
@@ -42,15 +42,15 @@ Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVRwithMotionRecorder(.uni
 
 ## Playback Procedure
 
-1. Press the play mode start button on the login screen of the application.
+1. Press the play mode start button on the login screen of the application.  
 ![CleanupRec_PlaybackStart](./Tutorials/images/CleanupRec_PlaybackStart.png)
-1. Click YES on the confirmation panel.
+1. Click YES on the confirmation panel.  
 ![CleanupRec_PlaybackYes](./Tutorials/images/CleanupRec_PlaybackYes.png)
-1. Press the Read File button on the playback panel and then select the recorded data file.
+1. Press the Read File button on the playback panel and then select the recorded data file.  
 ![CleanupRec_PlayReadFile](./Tutorials/images/CleanupRec_PlayReadFile.png)
-1. Press the start playback button to play the recorded motions.
+1. Press the start playback button to play the recorded motions.  
 ![CleanupRec_PlayStart](./Tutorials/images/CleanupRec_PlayStart.png)
-1. Press the stop playback button to stop the playing.
+1. Press the stop playback button to stop the playing.  
 ![CleanupRec_PlayStop](./Tutorials/images/CleanupRec_PlayStop.png)
 
 **Reference Video**  
