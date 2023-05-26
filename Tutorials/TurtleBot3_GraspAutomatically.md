@@ -32,9 +32,9 @@ It is recommended to check the operation of [normal darknet](https://github.com/
 
 The procedure is as follows:
 1. If you want to use CUDA, install the NVIDIA driver. (It is possible to run using the CPU without installing CUDA.)
-1. If you want to use CUDA, download and install it from [here](https://developer.nvidia.com/cuda-downloads).    
+2. If you want to use CUDA, download and install it from [here](https://developer.nvidia.com/cuda-downloads).    
 (For details, please adjust according to your PC and NVIDIA Driver environment.)
-1. Git clone darknet_ros.    
+3. Git clone darknet_ros.    
 Download the commit that have been verified to work.
 ```sh
 cd ~/catkin_ws/src
@@ -42,8 +42,8 @@ git clone --recursive https://github.com/leggedrobotics/darknet_ros.git
 cd darknet_ros
 git checkout 1027a280
 ```
-1. If you want to use CUDA, modify darknet_ros/darknet/Makefile. (GPU=1, CUDNN=1)
-1. Install darknet_ros.
+4. If you want to use CUDA, modify darknet_ros/darknet/Makefile. (GPU=1, CUDNN=1)
+5. Install darknet_ros.
 ```sh
 cd ~/catkin_ws
 catkin_make -DCMAKE_BUILD_TYPE=Release
