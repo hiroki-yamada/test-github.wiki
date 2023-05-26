@@ -1,7 +1,6 @@
 Virtual robots can be controlled by using SIGVerse and ROS (Robot Operating System).
 
 This section describes examples using ROS.
-For the examples which do not requires ROS, please see [[here|Tutorial]].
 
 
 # System Requirements
