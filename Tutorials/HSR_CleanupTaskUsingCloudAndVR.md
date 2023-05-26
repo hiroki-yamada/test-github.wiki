@@ -157,7 +157,7 @@ https://doc.photonengine.com/server/current/applications/loadbalancing/applicati
     1. Make the following settings.
         - Uncheck [Use Name Server]
         - Enter the IP address of Photon Server in [Server]
-        - Enter "5055" in [Port].
+        - Enter "5055" in [Port].  
 ![PhotonServerSettingsForLocalServer](./Tutorials/images/PhotonServerSettingsForLocalServer.png)
 1. Click [Assets]-[Reimport All] in the Unity menu.
 1. Click [Reimport] button to rebuild.
