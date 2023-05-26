@@ -16,7 +16,7 @@ Open a new terminal and run the following command:
 roslaunch sigverse_turtlebot3_open_manipulator grasping_teleop_key.launch
 ```
 
-### Windows startup procedure
+### Windows side startup procedure
 
 Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/OpenManipulator(.unity)] scene with reference to [here](Tutorial#Execution of Unity Scene).
 
