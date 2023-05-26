@@ -146,7 +146,7 @@ https://dashboard.photonengine.com/selfhosted
 Set the PublicIPAddress in \deploy\LoadBalancing\GameServer\bin\GameServer.xml.config.   
 If you set PublicIPAddress to blank, the IP address will be recognized automatically. Please refer to the following URL for details.   
 https://doc.photonengine.com/server/current/applications/loadbalancing/application#deploying_a_game_server
-1. <a name="LaunchPhotonServer">Start Photon Server.</a>  
+1. <a name="launch-photon-server">Start Photon Server.</a>  
 (**After restarting Windows, you will need to start the Photon Server again.**)
     1. Double-click PhotonControl.exe in the "\deploy\bin_Win64" folder to start the application.   
 (App icon appears on the Windows taskbar)
@@ -168,7 +168,7 @@ https://doc.photonengine.com/server/current/applications/loadbalancing/applicati
 
 If you want to run as a human (VR), please follow [here](#human-vr-execution-procedure).  
 If you want to run as a robot (ROS), please follow [here](#robot-ros-execution-procedure).  
-It doesn't matter which one you run first, but if you want to use a local server, please [Launch Photon Server](#LaunchPhotonServer) first.
+It doesn't matter which one you run first, but if you want to use a local server, please [Launch Photon Server](#launch-photon-server) first.
 
 ### Note
 
@@ -183,7 +183,7 @@ To solve this problem, you may need to run the robot side in the Unity editor or
 # Human (VR) Execution procedure
 ## Startup Procedure
 
-** * If you want to use a local server, please [[Launch Photon Server|#LaunchPhotonServer]] first. **
+** * If you want to use a local server, please [[Launch Photon Server|#launch-photon-server]] first. **
 
 ### Windows startup procedure
 
@@ -225,7 +225,7 @@ Windows (The details may differ from the latest version)
 
 ## Startup Procedure
 
-** * If you want to use a local server, please [[Launch Photon Server|#LaunchPhotonServer]] first. **
+** * If you want to use a local server, please [[Launch Photon Server|#launch-photon-server]] first. **
 
 Start the Ubuntu side and then the Windows side.
 
