@@ -117,7 +117,7 @@ The cloud environment construction procedure is as follows:
     1. Set [Photon Type] to "Photon PUN" and set the application name. (For example, the application name is "CleanupVR")
     1. Click [CREATE] button.
     1. Check that the PUN app is added to the dashboard app list, and write down the "App ID".   
-(The App ID is 36 digits. Click to display all digits.)
+(The App ID is 36 digits. Click to display all digits.)  
 ![PhotonAppId](./Tutorials/images/PhotonAppId.png)
 1. Configure the PUN settings.
     1. Open the SIGVerse project in Unity.
