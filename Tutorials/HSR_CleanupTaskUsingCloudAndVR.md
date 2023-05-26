@@ -131,11 +131,11 @@ The cloud environment construction procedure is as follows:
 
 ## 4b. Build Local server environment
 
-You can also use [Photon Server](https://doc.photonengine.com/en-US/server/current/getting-started/photon-server-in-5min) on a local network instead of the cloud.
+You can also use [Photon Server](https://doc.photonengine.com/server/current/getting-started/photon-server-in-5min) on a local network instead of the cloud.
 
 1. Sign in to [Photon official site](https://www.photonengine.com/).
 1. Install Photon Server.
-    1. Access [Photon Server page](https://www.photonengine.com/en-US/sdks#server-sdkserverserver).
+    1. Access [Photon Server page](https://www.photonengine.com/sdks#server-sdkserverserver).
     1. Click the version number to the right of "Download SDK" to download the zip file.
     1. Extract the downloaded file to the directory you want to install.
     1. Go to the following page and download the license file for a "100 CCU" license.   
@@ -145,7 +145,7 @@ https://dashboard.photonengine.com/selfhosted
 (If you are using the service only on your local machine, do not make the following settings)   
 Set the PublicIPAddress in \deploy\LoadBalancing\GameServer\bin\GameServer.xml.config.   
 If you set PublicIPAddress to blank, the IP address will be recognized automatically. Please refer to the following URL for details.   
-https://doc.photonengine.com/en-us/server/current/applications/loadbalancing/application#deploying_a_game_server
+https://doc.photonengine.com/server/current/applications/loadbalancing/application#deploying_a_game_server
 1. Start Photon Server. (**After restarting Windows, you will need to start the Photon Server again.**) &Aname(LaunchPhotonServer);
     1. Double-click PhotonControl.exe in the "\deploy\bin_Win64" folder to start the application.   
 (App icon appears on the Windows taskbar)
