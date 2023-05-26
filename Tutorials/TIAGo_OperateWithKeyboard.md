@@ -15,7 +15,7 @@ To start rviz, execute the following command.
 roslaunch sigverse_tiago_teleop_key teleop_key_with_rviz.launch
 ```
 
-### Windows startup procedure
+### Windows side startup procedure
 
 Start the [Assets/SIGVerse/ExampleScenes/TIAGo/TIAGoTeleop(.unity)] scene with reference to [[here|TutorialUsingROS#unity-scene-execution]].
     **A room will appear when you start. The room is randomly selected from 4 types.**
