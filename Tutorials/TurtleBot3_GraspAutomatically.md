@@ -89,5 +89,5 @@ Windows side (grasped "clock") (The details may differ from the latest version)
 
 ---
 **Reference Video**  
-(Image recognition is slow because no GPU is used.)
+(Image recognition is slow because no GPU is used.)  
 [![Movie](https://img.youtube.com/vi/eZgu1bO7KMM/0.jpg)](https://www.youtube.com/watch?v=eZgu1bO7KMM)
