@@ -34,7 +34,7 @@ Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVRwithMotionRecorder(.uni
 1. Under the MotionData folder, you can check the data file in Motions_yyyyMMdd_HHmmss.dat format.  
 ![CleanupRec_DataFolder](./Tutorials/images/CleanupRec_DataFolder.png)
 1. Stop the application.   
-&#x2a; You can continue to enter the playback mode without exiting, but basically you need to reboot.
+  * You can continue to enter the playback mode without exiting, but basically you need to reboot.
 
 **Reference Video**  
 [![Movie](https://img.youtube.com/vi/8g09wngT2_g/0.jpg)](https://www.youtube.com/watch?v=8g09wngT2_g)
