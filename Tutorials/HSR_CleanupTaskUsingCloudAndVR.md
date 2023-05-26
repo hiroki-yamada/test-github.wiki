@@ -225,7 +225,7 @@ Windows (The details may differ from the latest version)
 
 ## Startup Procedure
 
-** If you want to use a local server, please [Launch Photon Server](#launch-photon-server) first. **
+**If you want to use a local server, please [Launch Photon Server](#launch-photon-server) first.**
 
 Start the Ubuntu side and then the Windows side.
 
