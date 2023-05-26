@@ -1,6 +1,6 @@
 # Operate PR2 with keyboard
 
-## Startup procedure
+## Startup Procedure
 
 Start the Ubuntu side and then the Windows side.
 
