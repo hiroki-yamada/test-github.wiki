@@ -13,13 +13,13 @@ Motions and messages are recorded in a text file.
 Please refer [[the prerequisites of (HSR)Cleanup Task using Cloud and VR|HSR_CleanupTaskUsingCloudAndVR#prerequisites]].
 
 # Environments
-Please refer [[the environment construction of (HSR)Cleanup Task using Cloud and VR|HSR_CleanupTaskUsingCloudAndVR#Environments]].
+Please refer [[the environment construction of (HSR)Cleanup Task using Cloud and VR|HSR_CleanupTaskUsingCloudAndVR#environment-construction]].
 
 
 # Execution Procedure
 ## Recording Procedure
 
-1. Launch the human (VR) side and robot (ROS) side according to [[the execution procedure of (HSR)Cleanup Task using Cloud and VR|HSR_CleanupTaskUsingCloudAndVR#execution]].
+1. Launch the human (VR) side and robot (ROS) side according to [[the execution procedure of (HSR)Cleanup Task using Cloud and VR|HSR_CleanupTaskUsingCloudAndVR#execution-procedure]].
     - Human (VR) side execution procedure  
 Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVRwithMotionRecorder(.unity)] scene
     - Robot (ROS) side execution procedure
