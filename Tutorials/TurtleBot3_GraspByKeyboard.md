@@ -13,7 +13,7 @@ Start the Ubuntu side and then the Windows side.
 
 Open a new terminal and run the following command:
 ```sh
-$ roslaunch sigverse_turtlebot3_open_manipulator grasping_teleop_key.launch
+roslaunch sigverse_turtlebot3_open_manipulator grasping_teleop_key.launch
 ```
 
 ### Windows startup procedure
