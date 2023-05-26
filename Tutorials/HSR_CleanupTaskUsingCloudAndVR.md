@@ -54,7 +54,7 @@ See [[here|TutorialUsingROS#system-requirements]] for details.
 
 The procedure on the human (VR) side and the procedure on the robot (ROS) side are the same.
 
-When using the cloud, follow [[4a. Build Cloud environment|HSR_CleanupTaskUsingCloudAndVR#4a-build-cloud-environment]] procedure.  
+When using the cloud, follow [[4a. Build Cloud environment|#4a-build-cloud-environment]] procedure.  
 When using a local server, follow [[4b. Build Local server environment|HSR_CleanupTaskUsingCloudAndVR#4b-build-local-server-environment]] procedure.
 
 
