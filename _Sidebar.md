@@ -1,10 +1,10 @@
 * [[Home]]
-* [[Tutorial]]
-  * [[Tutorial (without ROS)|TutorialWithoutROS]]
+* [[Tutorials]]
+  * [[Tutorials (without ROS)|TutorialWithoutROS]]
     * [[Control of a human avatar by keyboard|ControlOfAHumanAvatarByKeyboard]]
     * [[Record and Play Character Movement (Save to Text file)|RecordAndPlayCharacterMovements_Text]]
     * [[Record and Play Character Movement (Save to MySQL)|RecordAndPlayCharacterMovements_MySQL]]
-  * [[Tutorial Using ROS|TutorialUsingROS]]
+  * [[Tutorials Using ROS|TutorialUsingROS]]
     * [[(TurtleBot3)Grasp by Keyboard|TurtleBot3_GraspByKeyboard]]
     * [[(TurtleBot3)Grasp Automatically|TurtleBot3_GraspAutomatically]] #darknet_ros(YOLO)
     * [[(TurtleBot3)SLAM|TurtleBot3_SLAM]]
