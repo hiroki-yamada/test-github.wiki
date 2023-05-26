@@ -148,7 +148,7 @@ If you set PublicIPAddress to blank, the IP address will be recognized automatic
 https://doc.photonengine.com/server/current/applications/loadbalancing/application#deploying_a_game_server
 1. Start Photon Server.  
 (**After restarting Windows, you will need to start the Photon Server again.**)  
-<a href='#LaunchPhotonServer' id='LaunchPhotonServer' class='anchor' aria-hidden='true'>LaunchPhotonServer</a>
+<a href='#LaunchPhotonServer' id='LaunchPhotonServer' class='anchor' aria-hidden='true'>LaunchPhotonServer</a>  
     1. Double-click PhotonControl.exe in the "\deploy\bin_Win64" folder to start the application.   
 (App icon appears on the Windows taskbar)
     1. Click [LoadBalancing (MyCloud)]-[Start as application] to start Photon Server.
