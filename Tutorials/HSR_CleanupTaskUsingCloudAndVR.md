@@ -91,9 +91,9 @@ https://assetstore.unity.com/packages/tools/network/pun-2-free-119922
 1. Download and import the asset.  
 Confirmed with version **2.40**.  
 The following should be unchecked when importing because these conflicts with other libraries.
-  - Photon/PhotonLibs/WebSocket/websocket-sharp.dll
-  - Photon/PhotonUnityNetworking/Demos
-  - SteamVR
+    - Photon/PhotonLibs/WebSocket/websocket-sharp.dll
+    - Photon/PhotonUnityNetworking/Demos
+    - SteamVR  
 ![ImportPUN](./Tutorials/images/ImportPUN.png)
 1. In the "PUN Setup" window, please [Skip] and then [Close].
 
