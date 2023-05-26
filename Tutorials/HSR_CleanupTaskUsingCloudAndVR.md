@@ -30,7 +30,7 @@ https://doc.photonengine.com/en-us/server/current/operations/requirements
 ## Prerequisites for Human (VR)
 
 ### Windows environment
-[[Basic requirements for using SIGVerse assets|Tutorial#System-Requirements]] are needed.
+[[Basic requirements for using SIGVerse assets|Tutorial#system-requirements]] are needed.
 
 ### VR Headset
 You need to meet the system requirements for the VR headset to work.   
@@ -47,15 +47,15 @@ Please install [VIVE Software](https://www.vive.com/us/setup) to use VIVE Headse
 ## Prerequisites for Robot (ROS)
 
 - Windows environment and Ubuntu environment   
-See [[here|TutorialUsingROS#System-Requirements]] for details.
+See [[here|TutorialUsingROS#system-requirements]] for details.
 
 
 # Environment Construction
 
 The procedure on the human (VR) side and the procedure on the robot (ROS) side are the same.
 
-When using the cloud, follow [[4a. Build Cloud environment|HSR_CleanupTaskUsingCloudAndVR#4a-Build-Cloud-environment]] procedure.  
-When using a local server, follow [[4b. Build Local server environment|HSR_CleanupTaskUsingCloudAndVR#4b-Build-Local-server-environment]] procedure.
+When using the cloud, follow [[4a. Build Cloud environment|HSR_CleanupTaskUsingCloudAndVR#4a-build-cloud-environment]] procedure.  
+When using a local server, follow [[4b. Build Local server environment|HSR_CleanupTaskUsingCloudAndVR#4b-build-local-server-environment]] procedure.
 
 
 ## 1. Create Photon account
@@ -165,8 +165,8 @@ https://doc.photonengine.com/en-us/server/current/applications/loadbalancing/app
 
 # Execution Procedure
 
-If you want to run as a human (VR), please follow [[here|#Human-(VR)-Execution-procedure]].  
-If you want to run as a robot (ROS), please follow [[here|#Robot-(ROS)-Execution-procedure]].  
+If you want to run as a human (VR), please follow [[here|#human-vr-execution-procedure]].  
+If you want to run as a robot (ROS), please follow [[here|#robot-ros-execution-procedure]].  
 It doesn't matter which one you run first, but if you want to use a local server, please [[Launch Photon Server|#LaunchPhotonServer]] first.
 
 ### Note
@@ -187,7 +187,7 @@ To solve this problem, you may need to run the robot side in the Unity editor or
 ### Windows startup procedure
 
 1. Launch SteamVR and the VR software to make the VR headset ready for use.
-1. Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene with reference to [[here|TutorialUsingROS#Unity-Scene-Execution]].
+1. Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene with reference to [[here|TutorialUsingROS#unity-scene-execution]].
 1. Click the [Human] button to log in as a human.
 1. If the robot is not logged in, wait for the robot to log in.
 
@@ -242,7 +242,7 @@ roslaunch sigverse_hsr_teleop_key teleop_key_with_rviz.launch
 
 ### Windows startup procedure
 
-1. Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene with reference to [[here|TutorialUsingROS#Unity-Scene-Execution]].
+1. Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene with reference to [[here|TutorialUsingROS#unity-scene-execution]].
 1. Click the [Robot] button to log in as a robot.
 1. If a human is not logged in, wait for the human to log in.
 

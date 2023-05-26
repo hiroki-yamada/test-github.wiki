@@ -18,7 +18,7 @@ roslaunch sigverse_hsr_teleop_key teleop_key_with_rviz.launch
 
 ### Windows side startup procedure
 
-Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrTeleop(.unity)] scene with reference to [[here|TutorialUsingROS#Unity-Scene-Execution]].
+Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrTeleop(.unity)] scene with reference to [[here|TutorialUsingROS#unity-scene-execution]].
 
   * A room will appear when you start. The room is randomly selected from 4 types.
 
