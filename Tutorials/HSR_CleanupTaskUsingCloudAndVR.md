@@ -155,9 +155,9 @@ https://doc.photonengine.com/server/current/applications/loadbalancing/applicati
     1. Click [Window]-[Photon Unity Networking]-[PUN Wizard].
     1. Click [Locate PhotonServerSettings].
     1. Make the following settings.
-      - Uncheck [Use Name Server]
-      - Enter the IP address of Photon Server in [Server]
-      - Enter "5055" in [Port].
+        - Uncheck [Use Name Server]
+        - Enter the IP address of Photon Server in [Server]
+        - Enter "5055" in [Port].
 ![PhotonServerSettingsForLocalServer](./Tutorials/images/PhotonServerSettingsForLocalServer.png)
 1. Click [Assets]-[Reimport All] in the Unity menu.
 1. Click [Reimport] button to rebuild.
