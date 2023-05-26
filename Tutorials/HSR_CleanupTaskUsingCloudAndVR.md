@@ -183,7 +183,7 @@ To solve this problem, you may need to run the robot side in the Unity editor or
 # Human (VR) Execution procedure
 ## Startup Procedure
 
-** * If you want to use a local server, please [[Launch Photon Server|#launch-photon-server]] first. **
+** * If you want to use a local server, please [Launch Photon Server](#launch-photon-server) first. **
 
 ### Windows startup procedure
 
@@ -225,7 +225,7 @@ Windows (The details may differ from the latest version)
 
 ## Startup Procedure
 
-** * If you want to use a local server, please [[Launch Photon Server|#launch-photon-server]] first. **
+** If you want to use a local server, please [Launch Photon Server](#launch-photon-server) first. **
 
 Start the Ubuntu side and then the Windows side.
 
