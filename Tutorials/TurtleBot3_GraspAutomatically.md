@@ -37,7 +37,7 @@ The procedure is as follows:
 1. Git clone darknet_ros.    
 Download the commit that have been verified to work.
 ```sh
-cd   /catkin_ws/src
+cd ~/catkin_ws/src
 git clone --recursive https://github.com/leggedrobotics/darknet_ros.git
 cd darknet_ros
 git checkout 1027a280
@@ -45,13 +45,12 @@ git checkout 1027a280
 1. If you want to use CUDA, modify darknet_ros/darknet/Makefile. (GPU=1, CUDNN=1)
 1. Install darknet_ros.
 ```sh
-cd   /catkin_ws
+cd ~/catkin_ws
 catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
   * Depending on the combination of GPU and CUDA, you may get an error like "Unsupported gpu architecture 'compute_30'" during catkin_make.   
 In that case, you can comment out the line related to compute_30 in CMakeLists.txt of darknet_ros to avoid the error.
   * For example, in the case of NVIDIA Tesla T4, delete the line "compute_30" and add "compute_75".
-
 
 ## Startup Procedure
 
