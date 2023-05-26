@@ -108,7 +108,7 @@ The following should be unchecked when importing because these conflicts with ot
 ## 4a. Build Cloud environment
 
 The free plan of Photon Cloud can connect up to 20 people at the same time. See the next page for details.   
-https://www.photonengine.com/en-US/pun/pricing
+https://www.photonengine.com/pun/pricing
 
 The cloud environment construction procedure is as follows:
 1. Sign in to [Photon official site](https://www.photonengine.com/).
