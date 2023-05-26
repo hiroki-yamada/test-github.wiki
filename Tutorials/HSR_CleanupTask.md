@@ -1,4 +1,4 @@
-# Execute Cleanup task with HSR [#hsr_cleanup]
+# Execute Cleanup task with HSR
 
 ## Startup Procedure
 
