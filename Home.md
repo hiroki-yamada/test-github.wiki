@@ -10,8 +10,9 @@
 ---    Since Photon Server is no longer available for free and the SteamVR library has not been updated,     ---
 ---    we recommend a tutorial using the Unity standard features.    ---
 ```
+<p align="center">
 [[(HSR)Cleanup Task using Cloud and VR|HSR_Cleanup-Task-using-Cloud-and-VR]]
-
+</p>
 
 
 <!--
