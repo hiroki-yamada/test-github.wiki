@@ -7,6 +7,8 @@
 
 # What is SIGVerse
 
+<font color="red">test red color</font>
+
 Understanding the mechanism of intelligence in human beings and animals is
 one of the most important approaches to developing intelligent robot
 systems. Since the mechanisms of such real-life intelligent systems are so
