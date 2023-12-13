@@ -11,7 +11,7 @@
 ---    we recommend a tutorial using the Unity standard features.    ---
 ```
 <p align="center">
-[[(HSR)Cleanup Task using Cloud and VR|HSR_Cleanup-Task-using-Cloud-and-VR]]
+--> [[(HSR)Cleanup Task using Cloud and VR|HSR_Cleanup-Task-using-Cloud-and-VR]]
 </p>
 
 
