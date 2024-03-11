@@ -16,7 +16,12 @@ end
 Robot Controller-->>Interactive Customer Service: I_am_ready
 Interactive Customer Service->>Robot Controller: Instruction Message
 Interactive Customer Service->>Robot Controller: (Instruction Image)
-Note right of Interactive Customer Service: Rational thoughts!
+Robot Controller->>Interactive Customer Service: Question 1
+Interactive Customer Service->>Robot Controller: Answer 1(Yes/No)
+Note right of Interactive Customer Service: :
+Robot Controller->>Interactive Customer Service: Question X
+Interactive Customer Service->>Robot Controller: Answer X(Yes/No)
+
 ```
 
 
