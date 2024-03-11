@@ -13,14 +13,12 @@ sequenceDiagram
 loop HealthCheck
   Interactive Customer Service->>Robot Controller: Are_you_ready?
 end
-Robot Controller->>Interactive Customer Service: I_am_ready
-Interactive Customer Service-->>Robot Controller: Hello John, how are you?
+Robot Controller-->>Interactive Customer Service: I_am_ready
+Interactive Customer Service->>Robot Controller: Instruction Message
+Interactive Customer Service->>Robot Controller: (Instruction Image)
 Note right of Interactive Customer Service: Rational thoughts!
 ```
 
-<p align="center">
---> [[(HSR)Cleanup Task using Cloud and VR|HSR_Cleanup-Task-using-Cloud-and-VR]]
-</p>
 
 
 <!--
