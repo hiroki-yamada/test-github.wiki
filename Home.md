@@ -1,4 +1,6 @@
 # これはテスト用Wikiです。
+# これはテスト用Wikiです。
+# これはテスト用Wikiです。
 
 ```diff
 ---    Under Construction    Under Construction    Under Construction    Under Construction    ---
@@ -8,14 +10,12 @@
 
 ```mermaid
 sequenceDiagram
-Alice->>John: Hello John, how are you?
 loop HealthCheck
-    John->>John: Fight against hypochondria
+  Interactive Customer Service->>Robot Controller: Are_you_ready?
 end
-Note right of John: Rational thoughts!
-John-->>Alice: Great!
-John->>Bob: How about you?
-Bob-->>John: Jolly good!
+Robot Controller->>Interactive Customer Service: I_am_ready
+Interactive Customer Service-->>Robot Controller: Hello John, how are you?
+Note right of Interactive Customer Service: Rational thoughts!
 ```
 
 <p align="center">
