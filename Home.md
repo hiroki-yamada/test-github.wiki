@@ -10,6 +10,9 @@
 
 ```mermaid
 sequenceDiagram
+loop Robot status always sent at regular intervals
+  Interactive Customer Service->>Robot Controller: Robot Status
+end
 loop HealthCheck
   Interactive Customer Service->>Robot Controller: Are_you_ready?
 end
