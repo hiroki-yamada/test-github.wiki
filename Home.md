@@ -26,7 +26,7 @@ Robot Controller->>Interactive Customer Service: Question X
 Interactive Customer Service->>Robot Controller: Answer X(Yes/No)
 Robot Controller->>Interactive Customer Service: Take Item
 Robot Controller->>Interactive Customer Service: Give Item
-Note right of Interactive Customer Service: Judge
+Note left of Robot Controller: Judge
 ```
 
 
