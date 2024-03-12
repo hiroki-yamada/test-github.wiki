@@ -22,10 +22,10 @@ Robot--)-Customer: I_am_ready
 Customer-)Robot: Instruction Message
 Customer-)Robot: (Instruction Image)
 Robot-)+Customer: Question 1
-Customer-)-Robot: Answer 1(Yes/No)
+Customer--)-Robot: Answer 1(Yes/No)
 Customer-->Robot: :
 Robot-)+Customer: Question X
-Customer-)-Robot: Answer X(Yes/No)
+Customer--)-Robot: Answer X(Yes/No)
 Robot-)Customer: Take Item
 Robot-)Customer: Give Item
 Note left of Robot: Judgment
