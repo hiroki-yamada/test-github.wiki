@@ -10,25 +10,25 @@
 
 ```mermaid
 sequenceDiagram
-participant Interactive Customer Service as Interactive Customer Service (Customer)
-participant Robot Controller as Robot Controller (Robot)
+participant Customer as Interactive Customer Service (Customer)
+participant Robot as Robot Controller (Robot)
 loop Robot status always sent at regular intervals
-  Interactive Customer Service->>Robot Controller: Robot Status
+  Customer->>Robot: Robot Status
 end
 loop Repeat until I_am_ready is returned
-  Interactive Customer Service->>+Robot Controller: Are_you_ready?
+  Customer->>+Robot: Are_you_ready?
 end
 Robot Controller-->>-Interactive Customer Service: I_am_ready
-Interactive Customer Service->>Robot Controller: Instruction Message
-Interactive Customer Service->>Robot Controller: (Instruction Image)
-Robot Controller->>+Interactive Customer Service: Question 1
-Interactive Customer Service->>-Robot Controller: Answer 1(Yes/No)
-Interactive Customer Service-->Robot Controller: :
-Robot Controller->>+Interactive Customer Service: Question X
-Interactive Customer Service->>-Robot Controller: Answer X(Yes/No)
-Robot Controller->>Interactive Customer Service: Take Item
-Robot Controller->>Interactive Customer Service: Give Item
-Note left of Robot Controller: Judgment
+Customer->>Robot: Instruction Message
+Customer->>Robot: (Instruction Image)
+Robot->>+Interactive Customer Service: Question 1
+Customer->>-Robot: Answer 1(Yes/No)
+Customer-->Robot: :
+Robot->>+Interactive Customer Service: Question X
+Customer->>-Robot: Answer X(Yes/No)
+Robot->>Interactive Customer Service: Take Item
+Robot->>Interactive Customer Service: Give Item
+Note left of Robot: Judgment
 ```
 
 
