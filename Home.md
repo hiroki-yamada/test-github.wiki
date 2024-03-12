@@ -18,7 +18,7 @@ end
 loop Repeat until I_am_ready is returned
   Customer-)+Robot: Are_you_ready?
 end
-Robot--)-Customer: I_am_ready
+Robot--)-+Customer: I_am_ready
 Customer-)Robot: Instruction Message
 Customer-)Robot: (Instruction Image)
 Robot-)+Customer: Question 1
