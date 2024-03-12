@@ -19,7 +19,7 @@ loop Repeat until I_am_ready is returned
   Customer->>+Robot: Are_you_ready?
 end
 Robot-->>-Customer: I_am_ready
-Customer->>x Robot: Instruction Message
+Customer-x Robot: Instruction Message
 Customer->>Robot: (Instruction Image)
 Robot->>+Customer: Question 1
 Customer->>-Robot: Answer 1(Yes/No)
