@@ -10,6 +10,8 @@
 
 ```mermaid
 sequenceDiagram
+participant Interactive Customer Service
+participant Robot Controller
 loop Robot status always sent at regular intervals
   Interactive Customer Service->>Robot Controller: Robot Status
 end
