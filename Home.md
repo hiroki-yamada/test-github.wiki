@@ -13,13 +13,13 @@ sequenceDiagram
 participant Customer as Interactive Customer Service (Customer)
 participant Robot as Robot Controller (Robot)
 loop Robot status always sent at regular intervals
-  Customer->>Robot: Robot Status
+  Customer-)Robot: Robot Status
 end
 loop Repeat until I_am_ready is returned
   Customer->>+Robot: Are_you_ready?
 end
 Robot-->>-Customer: I_am_ready
-Customer-x Robot: Instruction Message
+Customer->>Robot: Instruction Message
 Customer->>Robot: (Instruction Image)
 Robot->>+Customer: Question 1
 Customer->>-Robot: Answer 1(Yes/No)
