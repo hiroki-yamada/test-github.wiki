@@ -15,7 +15,7 @@ participant Robot Controller
 loop Robot status always sent at regular intervals
   Interactive Customer Service->>Robot Controller: Robot Status
 end
-loop HealthCheck
+loop Repeat until I_am_ready is returned
   Interactive Customer Service->>+Robot Controller: Are_you_ready?
 end
 Robot Controller-->>-Interactive Customer Service: I_am_ready
