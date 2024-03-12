@@ -18,16 +18,16 @@ end
 loop Repeat until I_am_ready is returned
   Customer->>+Robot: Are_you_ready?
 end
-Robot Controller-->>-Interactive Customer Service: I_am_ready
+Robot-->>-Customer: I_am_ready
 Customer->>Robot: Instruction Message
 Customer->>Robot: (Instruction Image)
-Robot->>+Interactive Customer Service: Question 1
+Robot->>+Customer: Question 1
 Customer->>-Robot: Answer 1(Yes/No)
 Customer-->Robot: :
-Robot->>+Interactive Customer Service: Question X
+Robot->>+Customer: Question X
 Customer->>-Robot: Answer X(Yes/No)
-Robot->>Interactive Customer Service: Take Item
-Robot->>Interactive Customer Service: Give Item
+Robot->>Customer: Take Item
+Robot->>Customer: Give Item
 Note left of Robot: Judgment
 ```
 
