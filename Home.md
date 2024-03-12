@@ -21,11 +21,11 @@ end
 Robot Controller-->>-Interactive Customer Service: I_am_ready
 Interactive Customer Service->>Robot Controller: Instruction Message
 Interactive Customer Service->>Robot Controller: (Instruction Image)
-Robot Controller->>Interactive Customer Service: Question 1
-Interactive Customer Service->>Robot Controller: Answer 1(Yes/No)
+Robot Controller->>+Interactive Customer Service: Question 1
+Interactive Customer Service->>-Robot Controller: Answer 1(Yes/No)
 Interactive Customer Service-->Robot Controller: :
-Robot Controller->>Interactive Customer Service: Question X
-Interactive Customer Service->>Robot Controller: Answer X(Yes/No)
+Robot Controller->>+Interactive Customer Service: Question X
+Interactive Customer Service->>-Robot Controller: Answer X(Yes/No)
 Robot Controller->>Interactive Customer Service: Take Item
 Robot Controller->>Interactive Customer Service: Give Item
 Note left of Robot Controller: Judgment
