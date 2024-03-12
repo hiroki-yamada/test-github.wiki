@@ -14,9 +14,9 @@ loop Robot status always sent at regular intervals
   Interactive Customer Service->>Robot Controller: Robot Status
 end
 loop HealthCheck
-  Interactive Customer Service->>Robot Controller: Are_you_ready?
+  Interactive Customer Service->>+Robot Controller: Are_you_ready?
 end
-Robot Controller-->>Interactive Customer Service: I_am_ready
+Robot Controller-->>-Interactive Customer Service: I_am_ready
 Interactive Customer Service->>Robot Controller: Instruction Message
 Interactive Customer Service->>Robot Controller: (Instruction Image)
 Robot Controller->>Interactive Customer Service: Question 1
@@ -26,7 +26,7 @@ Robot Controller->>Interactive Customer Service: Question X
 Interactive Customer Service->>Robot Controller: Answer X(Yes/No)
 Robot Controller->>Interactive Customer Service: Take Item
 Robot Controller->>Interactive Customer Service: Give Item
-Note left of Robot Controller: Judge
+Note left of Robot Controller: Judgment
 ```
 
 
