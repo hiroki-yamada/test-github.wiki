@@ -16,18 +16,18 @@ loop Robot status always sent at regular intervals
   Customer-)Robot: Robot Status
 end
 loop Repeat until I_am_ready is returned
-  Customer->>+Robot: Are_you_ready?
+  Customer-)+Robot: Are_you_ready?
 end
-Robot-->>-Customer: I_am_ready
-Customer->>Robot: Instruction Message
-Customer->>Robot: (Instruction Image)
-Robot->>+Customer: Question 1
-Customer->>-Robot: Answer 1(Yes/No)
+Robot--)-Customer: I_am_ready
+Customer-)Robot: Instruction Message
+Customer-)Robot: (Instruction Image)
+Robot-)+Customer: Question 1
+Customer-)-Robot: Answer 1(Yes/No)
 Customer-->Robot: :
-Robot->>+Customer: Question X
-Customer->>-Robot: Answer X(Yes/No)
-Robot->>Customer: Take Item
-Robot->>Customer: Give Item
+Robot-)+Customer: Question X
+Customer-)-Robot: Answer X(Yes/No)
+Robot-)Customer: Take Item
+Robot-)Customer: Give Item
 Note left of Robot: Judgment
 ```
 
